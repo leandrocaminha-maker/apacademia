@@ -1,0 +1,316 @@
+.section {
+  padding: 6rem 0;
+  background-color: var(--color-background);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.ctaWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: -1rem;
+  margin-bottom: 5rem;
+}
+
+.ctaButton {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: #fff;
+  padding: 1rem 2.5rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  box-shadow: 0 4px 15px rgba(229, 57, 83, 0.3);
+}
+
+.ctaButton:hover {
+  transform: translateY(-3px);
+  background-color: #d32f2f;
+}
+
+.ctaButtonAquatic {
+  background-color: var(--color-accent);
+  box-shadow: 0 4px 15px rgba(3, 169, 244, 0.3);
+}
+
+.ctaButtonAquatic:hover {
+  background-color: #0288d1;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: var(--color-primary);
+}
+
+.subtitle {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Destaque Musculação */
+.featuredCard {
+  display: flex;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 4rem;
+  transition: transform 0.3s ease;
+  min-height: 400px;
+}
+
+.featuredCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  border-color: var(--color-primary);
+}
+
+.featuredCardAquatic:hover {
+  border-color: var(--color-accent);
+}
+
+.featuredImage {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+  min-height: 300px;
+}
+
+.featuredContent {
+  flex: 1;
+  padding: 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.featuredContent h3 {
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.featuredContent p {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.featureList {
+  list-style: none;
+  padding: 0;
+}
+
+.featureList li {
+  margin-bottom: 0.5rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+/* Galeria Horizontal (Mundo Aquático) */
+.horizontalScroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+  margin-bottom: 4rem;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; /* Firefox */
+}
+
+.horizontalScroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.horizontalScroll::-webkit-scrollbar-track {
+  background: var(--color-surface);
+  border-radius: 10px;
+}
+
+.horizontalScroll::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 10px;
+}
+
+.horizontalScroll::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+.scrollItem {
+  flex: 0 0 auto;
+  width: 320px;
+  height: 380px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  scroll-snap-align: center;
+}
+
+.scrollItem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+  display: block;
+}
+
+.scrollItem:hover img {
+  transform: scale(1.05);
+}
+
+@media (max-width: 900px) {
+  .featuredCard {
+    flex-direction: column;
+  }
+  .featuredContent {
+    padding: 2rem;
+  }
+  .galleryGrid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .scrollItem {
+    width: 260px;
+    height: 320px;
+  }
+}
+
+@media (max-width: 500px) {
+  .galleryGrid {
+    grid-template-columns: 1fr !important;
+  }
+  .scrollItem {
+    width: 80vw;
+  }
+}
+
+/* Galeria Musculação */
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.galleryItem {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  height: 250px;
+}
+
+.galleryImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.5s ease;
+  display: block;
+}
+
+.galleryItem:hover .galleryImage {
+  transform: scale(1.05);
+}
+
+/* Grid Normal */
+.categoryTitle {
+  font-size: 1.8rem;
+  margin: 3rem 0 1.5rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-border);
+  color: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.iconWrapper {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--color-surface) 0%, rgba(229,57,53,0.05) 100%);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-primary);
+  transition: transform 0.5s ease, background 0.3s ease;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background-color: var(--color-primary);
+  transform: scaleY(0);
+  transition: transform 0.3s ease;
+  transform-origin: bottom;
+  z-index: 2;
+}
+
+.cardAquatic::before {
+  background-color: var(--color-accent);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  background-color: var(--color-surface-hover);
+}
+
+.card:hover .iconWrapper {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, var(--color-surface) 0%, rgba(229,57,53,0.15) 100%);
+}
+
+.card:hover::before {
+  transform: scaleY(1);
+}
+
+.cardContent {
+  padding: 1.5rem;
+  flex: 1;
+  background-color: var(--color-surface);
+  position: relative;
+  z-index: 1;
+}
+
+.cardContent h4 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  color: #fff;
+}
+
+.cardContent p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
